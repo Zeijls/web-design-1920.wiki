@@ -11,5 +11,7 @@
 
 6. Meaningful. At the highest level of experiential design, information that becomes meaningful directly impacts the emotions and perspectives of your reader-user in new ways. Meaningfulness is subjective and not always easy to capture, but if you can move your audiences in impactful ways by telling stories and capturing cultural, personal, and societal nuances, then you’ve really done something with communicative power.
 
+<img width="621" alt="Screenshot 2020-04-16 at 11 56 42" src="https://user-images.githubusercontent.com/45422060/79442937-78d3d200-7fd9-11ea-8d5a-c2da72dfcc48.png">
+
 
 
